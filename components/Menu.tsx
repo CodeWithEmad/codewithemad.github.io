@@ -12,6 +12,7 @@ const Menu = ({ onClose }: MenuProps) => {
   const { setTheme, resolvedTheme } = useTheme()
   const [mounted, setMounted] = useState(false)
 
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- standard next-themes mount guard
   useEffect(() => setMounted(true), [])
 
   const menuItems = [
