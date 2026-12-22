@@ -2,6 +2,20 @@ import { Project } from '@/types/project'
 
 export const projects: Project[] = [
   {
+    title: 'celeroxide',
+    description:
+      'A fast Prometheus exporter for Celery, written in Rust. A drop-in replacement for celery-exporter, tested side by side with it.',
+    image: '/images/projects/celeroxide.jpg',
+    technologies: ['Rust', 'Prometheus', 'Celery', 'Redis', 'RabbitMQ'],
+    githubUrl: 'https://github.com/CodeWithEmad/celeroxide',
+    otherUrls: [
+      {
+        url: 'https://pypi.org/project/celeroxide/',
+        text: 'PyPI',
+      },
+    ],
+  },
+  {
     title: 'Maintenance Helm chart',
     description: 'A Helm chart for deploying a maintenance page while swamped by work.',
     image: '/images/projects/maintenance-helm-chart.svg',
