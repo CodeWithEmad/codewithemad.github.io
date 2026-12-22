@@ -10,17 +10,6 @@ interface ResumeLeftProps {
 
 const ResumeLeft = memo<ResumeLeftProps>(({ data }) => (
   <div>
-    <h3 className='mb-6 text-2xl font-bold text-gray-800 dark:text-gray-100'>Summary</h3>
-    <div className='timeline-item'>
-      <div className='timeline-marker'>
-        <div className='timeline-circle' role='presentation' />
-        <div className='timeline-line' />
-      </div>
-      <div className='timeline-content'>
-        <p className='timeline-description'>{data.summary}</p>
-      </div>
-    </div>
-
     <h3 className='mb-6 text-2xl font-bold text-gray-800 dark:text-gray-100'>Education</h3>
     <TimelineSection>
       {data.education.map((edu, index) => (
@@ -34,15 +23,27 @@ const ResumeLeft = memo<ResumeLeftProps>(({ data }) => (
       ))}
     </TimelineSection>
 
-    <h3 className='mb-6 mt-12 text-2xl font-bold text-gray-800 dark:text-gray-100'>Certificates</h3>
+    <h3 className='mb-4 mt-12 text-2xl font-bold text-gray-800 dark:text-gray-100'>Certificates</h3>
+    <ul className='timeline-list'>
+      {data.certificates.items.map((certificate) => (
+        <li key={certificate}>{certificate}</li>
+      ))}
+    </ul>
+    <Link
+      href={data.certificates.url}
+      className='mt-3 inline-block text-blue-600 hover:underline'
+      target='_blank'
+      rel='noopener noreferrer'
+    >
+      Verify on LinkedIn
+    </Link>
 
-    <p>
-      You can find all of my certificates on my LinkedIn profile. Take a look{' '}
-      <Link className='underline' href={data.certificates.url} target='_blank'>
-        here
-      </Link>
-      .
-    </p>
+    <h3 className='mb-4 mt-12 text-2xl font-bold text-gray-800 dark:text-gray-100'>Languages</h3>
+    <ul className='timeline-list'>
+      <li>English: fluent</li>
+      <li>German: A1, learning toward B1</li>
+      <li>Persian: native</li>
+    </ul>
   </div>
 ))
 

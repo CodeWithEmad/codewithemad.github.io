@@ -10,7 +10,7 @@ export interface Education {
   title: string
   organization: string
   date: string
-  description: string
+  description?: string
 }
 
 export interface Project {
@@ -20,6 +20,7 @@ export interface Project {
 }
 
 export interface Experience {
+  group?: string
   title: string
   organization: string
   date: string
@@ -28,10 +29,10 @@ export interface Experience {
 }
 
 export interface ResumeData {
-  summary: string
   education: Education[]
   certificates: {
     url: string
+    items: string[]
   }
   experience: Experience[]
 }

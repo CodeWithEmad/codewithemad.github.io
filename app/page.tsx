@@ -1,7 +1,8 @@
 import Hero from '@/components/Hero'
 import About from '@/components/About'
+import CaseStudies from '@/components/CaseStudies'
+import Writing from '@/components/Writing'
 import Resume from '@/components/Resume'
-import Skills from '@/components/Skills'
 import Projects from '@/components/Projects'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
@@ -15,9 +16,10 @@ export default function Home() {
       <main className='xl:pl-20'>
         <Hero />
         <About />
+        <CaseStudies />
         <Resume />
-        <Skills />
         <Projects />
+        <Writing />
         <Contact />
       </main>
       <Footer />

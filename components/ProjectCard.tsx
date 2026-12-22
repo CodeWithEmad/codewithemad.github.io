@@ -3,9 +3,15 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 export const ProjectCard = ({ project }: { project: Project }) => (
-  <div className='mb-6 overflow-hidden rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 dark:bg-gray-800'>
+  <div className='h-full overflow-hidden rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 dark:bg-gray-800'>
     <div className='relative h-48 w-full'>
-      <Image src={project.image} alt={project.title} fill className='object-cover' />
+      <Image
+        src={project.image}
+        alt={project.title}
+        fill
+        sizes='(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw'
+        className='object-cover'
+      />
     </div>
     <div className='p-6'>
       <h3 className='mb-2 text-xl font-bold text-gray-800 dark:text-gray-200'>{project.title}</h3>

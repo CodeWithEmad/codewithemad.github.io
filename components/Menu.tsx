@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link'
-import { Home, User, FileText, BookOpen, Sun, Moon, MessageCircle, Layout } from 'lucide-react'
+import { Home, User, FileText, Sun, Moon, MessageCircle, Layout, Briefcase, PenLine } from 'lucide-react'
 import { useTheme } from 'next-themes'
 import { useEffect, useState } from 'react'
 
@@ -18,15 +18,16 @@ const Menu = ({ onClose }: MenuProps) => {
   const menuItems = [
     { href: '#hero', icon: <Home size={20} />, text: 'Home' },
     { href: '#about', icon: <User size={20} />, text: 'About' },
+    { href: '#work', icon: <Briefcase size={20} />, text: 'Work' },
     { href: '#resume', icon: <FileText size={20} />, text: 'Resume' },
-    { href: '#skills', icon: <BookOpen size={20} />, text: 'Skills' },
     { href: '#projects', icon: <Layout size={20} />, text: 'Projects' },
+    { href: '#writing', icon: <PenLine size={20} />, text: 'Writing' },
     { href: '#contact', icon: <MessageCircle size={20} />, text: 'Contact' },
   ]
 
   return (
     <nav className='flex h-full flex-col justify-center'>
-      <ul className='space-y-4'>
+      <ul className='space-y-3'>
         {menuItems.map((item) => (
           <li key={item.text} className='px-8 xl:px-4'>
             <Link

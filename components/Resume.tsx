@@ -11,26 +11,15 @@ const Resume = memo(() => {
         <div className='mb-16 text-center'>
           <h2 className='section-title'>Resume</h2>
           <p className='section-subtitle'>
-            Since the best resumes are open source, feel free to explore mine on{' '}
-            <Link
-              href='https://github.com/codewithemad/resume'
-              className='text-blue-600 hover:underline'
-              rel='noopener noreferrer'
-              target='_blank'
-            >
-              GitHub
-            </Link>
-            . Also, you can download the{' '}
             <Link href='/resume' className='text-blue-600 hover:underline'>
-              PDF version
+              Full CV as PDF
             </Link>
-            . Here&apos;s a sneak peak:
           </p>
         </div>
 
-        <div className='grid gap-8 md:grid-cols-2'>
-          <ResumeLeft data={resumeData} />
+        <div className='mx-auto max-w-3xl space-y-12'>
           <ResumeRight data={resumeData} />
+          <ResumeLeft data={resumeData} />
         </div>
       </div>
     </section>

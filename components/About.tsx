@@ -1,49 +1,39 @@
-import Image from 'next/image'
+import { pillars } from '@/data/highlights'
 
 const About = () => {
   return (
     <section id='about' className='py-8 md:py-16'>
       <div className='container mx-auto px-4' data-aos='fade-up'>
-        <div className='mb-16 text-center'>
-          <h2 className='section-title'>About Me</h2>
-          <p className='section-subtitle'>Discover the journey and expertise of a passionate software engineer.</p>
+        <div className='mb-12 text-center'>
+          <h2 className='section-title'>What I Do</h2>
+          <p className='mx-auto max-w-3xl text-lg text-gray-600 dark:text-gray-300'>
+            8+ years building and running software, from database queries to Kubernetes clusters to the team around
+            them.
+          </p>
         </div>
 
-        <div className='flex flex-col gap-8 lg:flex-row'>
-          <div className='lg:w-1/3'>
-            <Image
-              src={'/images/profile-img.jpg'}
-              alt='Profile'
-              className='w-full rounded-lg'
-              width={300}
-              height={300}
-            />
-          </div>
-          <div className='lg:w-2/3'>
-            <div className='space-y-4 text-lg italic text-gray-600 dark:text-gray-300'>
-              <p>
-                As a dedicated problem solver and technophile, I thrive on tackling complex challenges and staying ahead
-                of the curve with the latest technological advancements. Currently, I am a senior software engineer at
-                troweb, where I can fully leverage my passion for AI, technology and innovation.
-              </p>
-              <p>
-                My journey into the world of coding began in my teenage years when it was more of a captivating hobby.
-                Armed with a degree in Telecommunication Engineering, I soon discovered that software engineering was
-                where my true passion lay.
-              </p>
-              <p>
-                Since embarking on this career path, I have worked on numerous projects and contributed to several
-                notable startups and big companies. Today, I am part of the dynamic team at troweb and am also delving
-                into the exciting field of AI and Machine Learning in my spare time.
-              </p>
-              <p>
-                My technical repertoire includes expertise in Python, TypeScript, JavaScript, Dart, Flutter, NextJS, and
-                ReactJS, among other languages and frameworks. I am continually expanding my skill set and eager to
-                explore new technologies.
-              </p>
-            </div>
-          </div>
+        <div className='mx-auto grid max-w-5xl gap-8 md:grid-cols-2'>
+          {pillars.map((pillar) => (
+            <article key={pillar.title} className='rounded-xl bg-white p-6 shadow-lg dark:bg-gray-800'>
+              <h3 className='mb-2 text-xl font-bold text-gray-800 dark:text-gray-100'>{pillar.title}</h3>
+              <p className='mb-4 text-gray-600 dark:text-gray-400'>{pillar.text}</p>
+              <ul className='flex flex-wrap gap-2'>
+                {pillar.skills.map((skill) => (
+                  <li
+                    key={skill}
+                    className='rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-800 dark:bg-gray-700 dark:text-gray-200'
+                  >
+                    {skill}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
         </div>
+
+        <p className='mx-auto mt-8 max-w-3xl text-center text-gray-600 dark:text-gray-400'>
+          Open source is part of how I work: I contribute upstream and publish tools of my own.
+        </p>
       </div>
     </section>
   )

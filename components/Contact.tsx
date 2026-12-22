@@ -1,5 +1,6 @@
 import React from 'react'
-import { Twitter, Github, Linkedin } from 'lucide-react'
+import { Github, Linkedin } from 'lucide-react'
+import XIcon from './XIcon'
 
 const Contact = () => {
   return (
@@ -7,28 +8,12 @@ const Contact = () => {
       <div className='container mx-auto px-4' data-aos='fade-up'>
         <div className='mb-16 text-center'>
           <h2 className='section-title'>Contact</h2>
-          <p className='section-subtitle'>Let&apos;s connect and create something amazing together.</p>
+          <p className='section-subtitle'>LinkedIn is the best way to reach me.</p>
         </div>
 
-        <div className='mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 md:grid-cols-2'>
-          <div className='space-y-6'>
-            <p className='text-lg leading-relaxed text-gray-600 dark:text-gray-300'>
-              Feel free to reach out to me through any of these platforms. I&apos;m always open to discussing new
-              projects, creative ideas, or opportunities to be part of your visions.
-            </p>
-            <p className='text-lg leading-relaxed text-gray-600 dark:text-gray-300'>
-              Whether you have a question, proposal, or just want to say hello, I&apos;ll try my best to get back to
-              you!
-            </p>
-          </div>
-
-          <div className='flex flex-col gap-6 md:items-center md:justify-center'>
-            <SocialLink
-              href='https://twitter.com/CodeWithEmad'
-              icon={<Twitter size={24} />}
-              label='Twitter'
-              text='Follow me on Twitter'
-            />
+        <div className='mx-auto flex max-w-5xl justify-center'>
+          <div className='flex flex-col gap-6 md:flex-row md:gap-12'>
+            <SocialLink href='https://x.com/CodeWithEmad' icon={<XIcon />} label='X' text='Follow me on X' />
             <SocialLink
               href='https://github.com/codewithemad'
               icon={<Github size={24} />}

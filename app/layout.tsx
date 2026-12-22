@@ -30,9 +30,8 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://codewithemad.ir'),
-  title: 'Emad Rad - Senior Software Engineer',
-  description: 'Explore my portfolio and professional journey as a senior software engineer.',
-  manifest: '/site.webmanifest',
+  title: 'Emad Rad - Software Engineer & Technical Lead',
+  description: 'Explore my portfolio and professional journey as a software engineer and technical lead.',
   icons: {
     icon: [
       {
@@ -46,7 +45,7 @@ export const metadata: Metadata = {
         url: '/images/favicon-dark.ico',
       },
     ],
-    apple: '/apple-touch-icon.png',
+    apple: '/images/apple-touch-icon.png',
   },
   robots: {
     index: true,
@@ -57,8 +56,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Emad Rad - Senior Software Engineer',
-    description: 'Explore my portfolio and professional journey as a senior software engineer.',
+    title: 'Emad Rad - Software Engineer & Technical Lead',
+    description: 'Explore my portfolio and professional journey as a software engineer and technical lead.',
     url: 'https://codewithemad.ir',
     siteName: 'Emad Rad Portfolio',
     type: 'website',
@@ -68,25 +67,21 @@ export const metadata: Metadata = {
         url: 'https://codewithemad.ir/images/website-social-card.png',
         width: 1200,
         height: 630,
-        alt: 'Emad Rad - Senior Software Engineer Portfolio',
+        alt: 'Emad Rad - Software Engineer Portfolio',
         type: 'image/png',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Emad Rad - Senior Software Engineer',
-    description: 'Explore my portfolio and professional journey as a senior software engineer.',
+    title: 'Emad Rad - Software Engineer & Technical Lead',
+    description: 'Explore my portfolio and professional journey as a software engineer and technical lead.',
     creator: '@codewithemad',
     site: '@codewithemad',
     images: {
       url: 'https://codewithemad.ir/images/website-social-card.png',
-      alt: 'Emad Rad - Senior Software Engineer Portfolio',
+      alt: 'Emad Rad - Software Engineer Portfolio',
     },
-  },
-  other: {
-    'msapplication-TileColor': '#da532c',
-    'apple-mobile-web-app-title': 'Emad Rad - Senior Software Engineer',
   },
   category: 'technology',
 }
@@ -102,7 +97,7 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${raleway.variable} ${openSans.variable} bg-white font-sans text-gray-700 antialiased dark:bg-gray-900 dark:text-gray-200`}
       >
-        <ThemeProvider attribute='class' defaultTheme='system' enableSystem>
+        <ThemeProvider attribute='class' defaultTheme='system' enableSystem disableTransitionOnChange>
           <LenisProvider>
             <AOSInit />
             {children}

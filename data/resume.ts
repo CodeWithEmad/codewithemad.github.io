@@ -1,27 +1,24 @@
 import { ResumeData } from '../types/resume'
 
 export const resumeData: ResumeData = {
-  summary: `Senior software engineer with more than 7 years of expertise in developing scalable applications used by over 100 thousand users. Proficient in multiple programming languages and frameworks. Consistently worked in international environments with cross-functional teams to drive growth through innovative solutions. Committed to continuous learning and adapting to emerging technologies. Good team player and active open-source contributor.`,
-
   education: [
     {
       title: 'B.Sc in Telecommunication Engineering',
       organization: 'Kermanshah University of Technology, Kermanshah, Iran',
-      date: 'September 2012 - May 2016',
-      description:
-        "My mind was with the university's courses, but my heart was with the programming. in the first semesters, I started to learn C++ and Python and taught my classmates for the finals. I also taught Matlab for 5 semesters.",
-    },
-    {
-      title: 'Diploma in Math and Physics',
-      organization: 'Javad Al`Aeme, Kermanshah, Iran',
-      date: 'September 2008 - May 2012',
-      description:
-        'I had an amazing experience in high school. In addition to regular courses, I enjoyed learning Visual Basic and Web development, during which I created a website for our high school.',
+      date: 'September 2012 - September 2016',
     },
   ],
 
   certificates: {
     url: 'https://www.linkedin.com/in/emadehsanrad/details/certifications/',
+    items: [
+      'Scaling Cloud Native Applications with KEDA, Linux Foundation (2026)',
+      'LangChain, LangGraph, DeepAgents, LangChain Academy (2026)',
+      'Introduction to Model Context Protocol, Anthropic (2026)',
+      'Rancher and Kubernetes Basics, Rancher Academy (2026)',
+      'AWS Cloud Practitioner, Amazon Web Services (2025)',
+      'Neo4j Certified Professional, Neo4j Graph Academy (2025)',
+    ],
   },
 
   experience: [
@@ -29,62 +26,71 @@ export const resumeData: ResumeData = {
       title: 'Technical Lead',
       organization: 'Abstract Technology, Berlin, Germany',
       date: 'July 2025 - Present',
-      description: '',
       bulletPoints: [
-        'Mentored engineers through code reviews and best practices.',
-        'Translated business requirements into scalable technical solutions.',
-        'Conducted technical interviews and evaluated candidates to build a high-performing engineering team.',
-        'Worked with different proctoring solutions like Smowl, ProctorU and Examity to ensure secure online examinations.',
+        'Lead the development and DevOps teams, hands-on: own system design and delivery; ran 20+ technical interviews and automated the interview process.',
+        'Moved the team from Kanban-style work to Scrum with weekly planning and deploys, and introduced code reviews to raise code quality.',
+        'Took over DevOps: run GDPR-aligned Kubernetes on Hetzner across several clusters, with about 50 client deployments.',
+        'Standardized infrastructure with Terraform and Ansible (provisioning, firewalls, volumes, hardening); introduced daily security scans and resolved most findings in inherited systems.',
+        'Built central monitoring from scratch (VictoriaMetrics, Alertmanager) where 50+ servers had none; it now monitors 100+ servers and client websites.',
+        'Shipped AI tools in the LMS (RAG-based AI Assistant, AI Studio, AI detection, anti-cheating) to every client on an AI-enabled plan.',
+        'Closed strategic partnerships with the World Health Organization, Eclipse Foundation, German University of Digital Science and Exasol; run technical sessions and deliver the work, including European Digital Credentials.',
       ],
     },
     {
+      group: 'Notion Wave Inc. - Remote, December 2019 - July 2025',
       title: 'Senior Software Engineer',
-      organization: 'troweb, Dubai, UAE',
+      organization: 'troweb, AI-powered knowledge management system',
       date: 'January 2024 - July 2025',
-      description: '',
       bulletPoints: [
-        'Design and implement an event driven architecture using Kafka and Kubernetes, reducing the system latency by 30%.',
-        'Building RAG pipelines and designing agentic workflows to enhance automation and intelligent decision-making.',
-        // 'Designed an onboarding program for new engineers, ensuring a smooth transition and rapid integration into the team.',
+        'Built multi-modal RAG pipelines over user-uploaded documents, plus agentic workflows.',
+        'Built FastAPI and gRPC services with event-driven communication on Kafka and Kubernetes.',
+        'Worked with compliance teams on SOC 2 Type 2 certification, resulting in a clean audit.',
+        'Mentored new engineers through an onboarding program.',
       ],
     },
     {
-      title: 'Senior Software Engineer',
-      organization: 'edSPIRIT, Dubai, UAE',
-      date: 'November 2021 - January 2023',
-      description: '',
+      group: 'Notion Wave Inc. - Remote, December 2019 - July 2025',
+      title: 'Software Engineer',
+      organization: 'edSPIRIT, e-learning SaaS platform',
+      date: 'November 2021 - January 2024',
       bulletPoints: [
         {
-          text: 'Led the design and development of edSPIRIT, a scalable SaaS Open edX platform, resulting in a client base of more than 200, boosting overall growth.',
+          text: 'Led the design and development of edSPIRIT, a SaaS platform to launch, manage and upgrade custom Open edX instances (plugins, XBlocks) on multiple Kubernetes clusters, adopted by 200+ academic institutions.',
           link: { url: 'https://edspirit.com', text: 'edSPIRIT' },
         },
-        {
-          text: 'Recognized as a core contributor in the Open edX community, an open-source learning platform used by millions.',
-          link: { url: 'https://openedx.org', text: 'Open edX' },
-        },
-        // 'Supervised infrastructure transition (EKS to in-house clusters) and major upgrades with 99.99% uptime.',
+        'Built a real-time KPI dashboard with OpenTelemetry, Grafana and custom data pipelines, giving the team faster visibility into production issues.',
+        'Saved $60K/year by migrating large AWS EKS clusters to in-house Kubernetes clusters on Hetzner.',
       ],
     },
-    // {
-    //   title: 'Software Engineer',
-    //   organization: 'Pubnito, Tehran, Iran',
-    //   date: 'December 2019 - November 2021',
-    //   description: 'Maintainer of Pubnito Studio, a part of Pubnito Digital Book Store.',
-    //   bulletPoints: [
-    //     'Implemented multi-tenancy support, enhancing scalability and reducing operational costs by 20%.',
-    //     'Integrated authentication and other services with SSO with Keycloak, enhancing security and system efficiency.',
-    //     // 'Devised a web scraping tool that automated 100% of the EPUB creation workflow, saving our content team 3+ months of work and securing a partnership with Rice University.',
-    //   ],
-    // },
-    // {
-    //   title: 'Backend Developer',
-    //   organization: 'InstructHub, Tehran, Iran',
-    //   date: 'September 2017 - January 2019',
-    //   bulletPoints: [
-    //     'Refactored a large legacy codebase from Python 2 to 3, resulting in system performance and using modern libraries.',
-    //     'Worked closely with stakeholders to gather and analyze requirements for developing software solutions.',
-    //     'Optimized database queries and implemented caching strategies, reducing average API response time.',
-    //   ],
-    // },
+    {
+      group: 'Notion Wave Inc. - Remote, December 2019 - July 2025',
+      title: 'Software Engineer',
+      organization: 'Pubnito, content-based platform',
+      date: 'December 2019 - November 2021',
+      bulletPoints: [
+        'Migrated Docker Compose applications to Kubernetes, making deployments more reliable.',
+        'Introduced SSO with Keycloak across products and added multi-tenancy support.',
+        {
+          text: 'Built a web scraper that fully automated EPUB book creation, replacing about 3 months of planned manual work and supporting a partnership with Rice University.',
+          link: { url: 'https://www.rice.edu/', text: 'Rice University' },
+        },
+      ],
+    },
+    {
+      title: 'Backend Developer',
+      organization: 'Arvino, travel and experiences platform',
+      date: 'July 2018 - December 2019',
+      bulletPoints: [
+        'Migrated a large legacy codebase from Python 2 to 3, improving security and performance.',
+        'Inherited the platform and made its API much faster with caching, better database queries and best practices.',
+        'Built CI/CD pipelines for faster and safer deployments.',
+      ],
+    },
+    {
+      title: 'Compulsory Military Service',
+      organization: 'Iran',
+      date: '2016 - 2018',
+      bulletPoints: [],
+    },
   ],
 }
